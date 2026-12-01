@@ -1,0 +1,50 @@
+# Fare Vāna'a — données extraites
+
+Source : https://www.farevanaa.pf/fra/dictionnaire (formulaire `F_dico`, POST).
+Date d'extraction : 2026-12-01.
+
+## Fichiers
+
+- `dictionnaire.json` — dataset complet structuré (articles + sous-entrées, blocs de contenu, médias, étymologies, concordances).
+- `dictionnaire_compact.json` — version allégée pour import (mêmes entrées, sans les blocs HTML détaillés ni les médias).
+- `site_pages.json` — contenu des pages du site (accueil, présentation, membres, missions, informations, publications, contributions, liens, contact, arbre, dictionnaire).
+- `scrape_farevanaa.py` — script de réextraction.
+
+## Chiffres
+
+- Entrées : 28179
+- Articles complets : 17313
+- Sous-entrées (gloss + lien vers l'article parent) : 10866
+- Mots-vedettes uniques : 25709
+- Définitions : 25614
+- Exemples : 9483
+- Sous-entrées incluses dans les articles : 11348
+
+## Schéma d'une entrée
+
+```json
+{
+  "id": 1,
+  "headword": "fare",
+  "entry_type": "article",
+  "homograph": null,
+  "part_of_speech": ["n.c."],
+  "definitions": ["maison, case, domicile, demeure, bâtiment, construction."],
+  "examples": [{"tahitian": "...", "french": "..."}],
+  "synonyms": ["- Syn. ..."],
+  "see_also": ["- Cf. ..."],
+  "notes": ["(Davies)"],
+  "subentries": [{"headword": "fare ahira'a", "translation": "‘nichoir...’"}],
+  "text": "...",
+  "is_full": true,
+  "parent": null,
+  "blocks": [{"type": "definition", "text": "...", "style": "..."}],
+  "audio": [], "images": [], "etymology": [], "concordances": []
+}
+```
+
+Pour une sous-entrée, `is_full` vaut `false`, `definitions` est vide, `gloss` contient la traduction courte et `parent` contient `{"id": "...", "headword": "..."}`.
+
+## Remarques
+
+- Le site plafonne certaines sections de résultats à 200 lignes. Le dataset a été constitué à partir de l'index français (non plafonné) et des articles parents récupérés par identifiant ; la couverture est donc très large, mais pas garantie à 100 %.

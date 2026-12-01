@@ -1,0 +1,1087 @@
+{
+  "site": {
+    "name": "Académie tahitienne - Fare Vāna’a",
+    "base_url": "https://www.farevanaa.pf",
+    "scraped_at": "2026-12-01",
+    "source": "https://www.farevanaa.pf"
+  },
+  "navigation": [
+    {
+      "label": "Accueil",
+      "url": "https://www.farevanaa.pf/fra/accueil"
+    },
+    {
+      "label": "Presentation",
+      "url": "https://www.farevanaa.pf/fra/presentation"
+    },
+    {
+      "label": "Dictionnaire",
+      "url": "https://www.farevanaa.pf/fra/dictionnaire"
+    },
+    {
+      "label": "Membres",
+      "url": "https://www.farevanaa.pf/fra/membres"
+    },
+    {
+      "label": "Missions",
+      "url": "https://www.farevanaa.pf/fra/missions"
+    },
+    {
+      "label": "Informations",
+      "url": "https://www.farevanaa.pf/fra/informations"
+    },
+    {
+      "label": "Publications",
+      "url": "https://www.farevanaa.pf/fra/publications"
+    },
+    {
+      "label": "Contributions",
+      "url": "https://www.farevanaa.pf/fra/contributions"
+    },
+    {
+      "label": "Liens",
+      "url": "https://www.farevanaa.pf/fra/liens"
+    },
+    {
+      "label": "Contact",
+      "url": "https://www.farevanaa.pf/fra/contact"
+    },
+    {
+      "label": "Arbre",
+      "url": "https://www.farevanaa.pf/fra/arbre"
+    }
+  ],
+  "pages": {
+    "accueil": {
+      "url": "https://www.farevanaa.pf/fra/accueil",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "'IA ORA NA",
+        "BIENVENUE SUR LE SITE DU FARE VĀNA’A",
+        "-->",
+        "Rechercher dans le dictionnaire",
+        "EDITORIAL",
+        "Une langue vivante, un dictionnaire en mouvement",
+        "Normal",
+        "0",
+        "21",
+        "false",
+        "FR",
+        "X-NONE",
+        "Depuis sa mise en ligne en 2014, le dictionnaire numérique de l’Académie",
+        "tahitienne – Fare Vāna’a s’est imposé comme un outil de référence pour les",
+        "passionnés de la langue tahitienne. Aujourd’hui modernisé, il propose une",
+        "navigation plus intuitive, des contenus enrichis et des fonctionnalités",
+        "interactives, avec un accès facilité en français comme en tahitien.",
+        "Parmi les évolutions notables, la rubrique « Informations »",
+        "occupe désormais une place centrale. Elle accueille les lettres d’information",
+        "de l’Académie tahitienne et permet de suivre régulièrement l’actualité de ses",
+        "travaux, contribuant ainsi à renforcer le lien avec le public.",
+        "Le dictionnaire lui-même continue de s’enrichir au fil du temps grâce à",
+        "l’intégration régulière de nouveaux mots, témoignant du dynamisme et de la",
+        "vitalité de la langue tahitienne.",
+        "Ce projet a pu voir le jour grâce au soutien précieux de la Banque SOCREDO,",
+        "partenaire engagé aux côtés de l’Académie Tahitienne. Dans le cadre de cette",
+        "collaboration, l’Académie a également contribué à la réalisation du calendrier",
+        "2026 de la banque, illustrant une volonté commune de valoriser la langue et la",
+        "culture polynésiennes.",
+        "Nous vous remercions pour votre fidélité et vous invitons à découvrir ces",
+        "nouvelles fonctionnalités, tout en continuant à explorer, avec nous, la",
+        "richesse de la langue tahitienne.",
+        "Restez connectés et continuez à explorer la richesse de la langue tahitienne avec nous !",
+        "polices de caractères tahitiennes",
+        "Afin de profiter pleinement de la richesse typographique de la langue polynésienne, nous vous proposons de télécharger les différentes polices tahitiennes adaptées.",
+        "En savoir plus",
+        "Un mot du dictionnaire",
+        "'ĀRŌRŌ",
+        "None v.i. Epier. Erā te puhi e 'ārōrō mai ra mai roto mai i tōna 'āpo'o ! = Voilà l'anguille qui nous épie de son trou ! Cf. HA’APAPĀ, MOEMOE, TĀMOEMOE",
+        "Consultez le DICTIONNAIRE",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "presentation": {
+      "url": "https://www.farevanaa.pf/fra/presentation",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "PRÉSENTATION GÉNÉRALE",
+        "Historique de l'Académie Tahitienne",
+        "-->",
+        "Introduction",
+        "La langue tahitienne",
+        "constitue l’un des fondements essentiels de l’identité culturelle polynésienne.",
+        "Porteuse de savoirs, de traditions et de visions du monde transmises de",
+        "génération en génération, elle occupe une place centrale dans le patrimoine",
+        "immatériel de la Polynésie française.",
+        "La création de l’Académie",
+        "tahitienne répond à une volonté forte : celle de préserver, structurer et",
+        "transmettre cette langue, tout en l’adaptant aux réalités contemporaines. À",
+        "travers ses travaux, l’Académie a doté le tahitien d’outils linguistiques solides",
+        "— grammaire, dictionnaires, lexiques — indispensables à son enseignement et à",
+        "son rayonnement.",
+        "Le présent document",
+        "s’inscrit dans cette dynamique de transmission et de valorisation, en retraçant",
+        "les étapes marquantes de l’action de l’Académie et l’engagement de celles et",
+        "ceux qui ont œuvré à la reconnaissance et à la pérennité de la langue tahitienne.",
+        "Historique",
+        "Création d'une Académie Tahitienne",
+        "​L'idée d'une Académie tahitienne semble être née à peu près en même temps chez deux hommes et sans qu'ils se soient concertés.",
+        "Il s'agit de Martial Lorss, alors le spécialiste reconnu de la langue tahitienne et de John Martin, qui, à la tête du programme tahitien de Radio Tahiti, exerce la mission que nous avons décrite plus haut.",
+        "Martial IORSS dans son allocution à l'inauguration du Musée Paul Gaugin à Papeari en",
+        "1965.",
+        "John Martin",
+        "​L'un et l'autre réalisent, chacun dans son domaine, la nécessité d'une autorité collective pour désigner les règles du bon usage et pour enrichir le vocabulaire de tous les termes qui font encore défaut à la langue pour qu'elle puisse devenir une langue de communication moderne.",
+        "Cependant cette idée resta longtemps sans se concrétiser faute d'avoir trouvé dans les autorités politiques une oreille intéressée.",
+        "En 1967, un incident va entraîner une attitude différente chez le Gouverneur Sicurani. En effet, le 22 février 1967, le Conseiller Territorial John Teariki ancien député de la Polynésie Française, sollicite, conformément à l'arrêté du 11 décembre 1932, l'autorisation de faire paraître un hebdomadaire de langue tahitienne et se la voit refuser. Cette interdiction motivée sans doute par des considérations politiques plus que par une hostilité à la langue tahitienne, n'en provoque pas moins une émotion considérable.",
+        "Le 25 avril 1967, la Commission Permanente de l'Assemblée Territoriale demande, à l'unanimité, l'abrogation du décret sur la presse. Le 29 mai,",
+        "en session plénière, l'Assemblée réitère la demande de sa Commission Permanente, réclamant que le Président de la République soit saisi de cette affaire",
+        "\"L'Affaire\" n'intéresse probablement que très médiocrement les autorités supérieures de la République. Le Gouverneur Sicurani s'aperçoit qu'il a blessé la susceptibilité publique et sans doute éprouve-t-il le besoin de montrer qu'il n'a pas été guidé par des intentions malveillantes à l'égard du tahitien. En effet, le 23 août",
+        "1967, John Teariki, qui n'a pourtant pas renouvelé sa demande, se voit accorder ce qui lui avait été refusé au mois de février, et le 30 août, le Conseil de Gouvernement approuvait le principe de la création d'une \"Académie de la Langue Tahitienne\".",
+        "Ce projet rencontra malheureusement bien des obstacles et la délibération 72-92 qui créait l'Académie Tahitienne ne fut votée que le 2 août 1972.",
+        "Quelques jours après, la commission de désignation prévue par l'article 2 se réunit et établit la liste des 20 premiers académiciens. Pourtant la délibération de l'Assemblée Territoriale ne sera rendue exécutoire que le 15 juin 1973, près d'un an plus tard par arrêté n° 2020 et il faudra attendre encore une autre année pour que le gouverneur convoque l'Académie.",
+        "Le mardi 2 juillet 1974, le Gouverneur Daniel Videau présidait, dans la salle du Conseil de Gouvernement, la séance inaugurale de l'Académie Tahitienne. Ainsi s'achevait un processus de sept années, entamé le 30 août 1967 par l'approbation en Conseil de Gouvernement du principe de la création d'une Académie de la langue tahitienne.",
+        "Les textes officiels qui l'instituaient avaient laissé à l'Académie le soin de rédiger ses statuts. C'est ce qu'elle fit dans les premières séances, rédigeant aussi dans la foulée son règlement intérieur. Les statuts furent soumis à l'Assemblée Territoriale qui les accepta le 5 décembre 1974 (délibération n° 74.178, rendue exécutoire par arrêté n° 294/AA du 16 janvier 1975, publié au journal officiel le 22 janvier",
+        "1975).",
+        "Samuel RAAPOTO",
+        "L'Académie n'avait pas de local. Le Président Raapoto qui était l'un des académiciens lui",
+        "offrit l'hospitalité au siège de l'Église Évangélique. C'est dans ce local prêté par l'Église Évangélique que débutèrent les travaux",
+        "à partir du mois de septembre 1974.",
+        "L'Académie se choisit un nom tahitien, après quelques discussions, elle retint celui de \"Fare Vāna'a\".",
+        "Le nom de Fare Vāna'a, sous lequel la nouvelle institution culturelle a choisi d'être désignée en langue tahitienne, rappelle une institution des anciens villages polynésiens.",
+        "Il n'existait pas d'écoles, mais la jeunesse se rendait au fare vāna'a ou fare vānaga où des vieillards l'instruisaient des légendes de l'île ou du district, des généalogies des chefs.",
+        "En mémorisant les traditions de leurs peuple, les jeunes apprenaient également le beau parler.",
+        "Premiers membres de l'Académie - Fare Vāna’a",
+        "​ De gauche à droite :",
+        "Assis : Pasteur Samuel Raapoto, Geneviève Clark-Cadousteau, Elie Salmon, Marc Tevane, John Martin, Willy Lagarde, Père Hubert Coppenrath.",
+        "Debout : Roland Sue, Ame Huri, Paul Prévost, Rosa Klima, Paul Langomazino, Antonina Peni, Flora Devatine, Yves Lemaître, Alexandre Holozet, John Doom.",
+        "Absents sur la photo : Francis Sanford, Joseph Kimitete, Raymond Pietri.",
+        "Démissions, décès, élections",
+        "​Au fil des années, le visage de l'Académie s'est modifié. Parmi les vingt premiers académiciens, trois ne tardèrent à donner leur démission en 1978 : Messieurs Joseph Kimitete (3 avril 1978), Francis Sanford (11 avril 1978) et Paul Langomazino (9 décembre 1978), un en 1982 : Monsieur Paul Prévost (17 novembre 1982), un en 1986 : Monsieur Alexandre Holozet (29 septembre 1986). D'autres furent emportés par la mort : D'abord le Président de l'Église Évangélique, Samuel Raapoto (juin 1976) suivi de son remplaçant Victor Teriierooiterai (10 octobre 1984), Monsieur Elie Salmon (1er mars 1994), de Madame Antonina Peni (20 juillet 1999), de Monsieur Roland Sue (18 janvier 2000), de Madame Geneviève Clark-Cadousteau (19 décembre 2001), de Monsieur Willy Lagarde (21 décembre 2001) et de Madame Rosa Klima (2 décembre 2002)",
+        "Pour prendre la place de ces disparus l'Académie élit Myron Mataoa (1978), Jessie Poroi (1978), Pasteur Arapari Paparai (en 1979), Patua Coulin (1983), Duro Raapoto (1983), Simone Hargous (1986), Louise Peltzer (1998), Winston Pukoki (2000), Johanna Nouveau (2000), Voltina Dauphin (2002), Etienne Chimin (2002), Denise Terorotua (2003)",
+        "To'ohitu",
+        "Le premier To'ohitu de gauche à droite : Mgr Hubert Coppenrath,",
+        "Pasteur Samuel Raapoto, Marc TEvane, John Martin, Nedo Salmon",
+        "Assisse : Geneviève Clark-Cadousteau",
+        "L'Académie est administrée par un bureau de sept membres, To'ohitu, élus pour trois ans, qui sont : un directeur, un chancelier, un secrétaire, un trésorier, trois assesseurs.",
+        "Premiers travaux",
+        "De gauche à droite : Yves Lemaître, Paul Prevost,",
+        "Alexandre Holozet, Samuel Raapoto,",
+        "Raymond Pietri, Roland Sue et John Martin",
+        "​Ayant réglé ces formalités administratives, le Fare Vāna'a put se mettre au travail.",
+        "Ce qui apparut le plus urgent était la rédaction d'une grammaire. Beaucoup de gens prétendaient qu'il n'y avait aucune règle grammaticale en tahitien et les règles implicites transmises par les anciens étaient souvent oubliées par les jeunes locuteurs.",
+        "La commission de la langue fut chargée de rédiger un projet de grammaire, soumis chapitre par chapitre à l'assemblée plénière. En fait on s'aperçut bien vite que sous peine de voir les travaux se prolonger indéfiniment, l'assemblée plénière devait se contenter d'arbitrer les questions les plus difficiles, quand il n'y avait pas unanimité à la commission de la langue. On peut dire cependant que la quasi-totalité des membres du Fare Vāna'a a participé à l'élaboration de la grammaire.",
+        "Le projet terminé et approuvé en première lecture, la commission de la langue procéda à une seconde lecture puis à une troisième. Enfin après plus de dix années de travaux, le manuscrit fut déposé chez l'imprimeur et la grammaire parut en décembre 1986.",
+        "Il s'agissait d'un ouvrage de 434 pages de format 21 x 29 cm, tiré à 3 000 exemplaires.",
+        "Tout en poursuivant la rédaction de la grammaire, l'Académie dut faire face à des demandes qui lui étaient adressées pour aider l'enseignement du tahitien dans les écoles.",
+        "C'est ainsi qu'en collaboration avec le Service de l'enseignement, elle rédigea \" Tā'u puta reo Tahiti \" manuel scolaire pour les classes de CM1 et CM2, ainsi que \" Hei pua ri'i \", séries 1 et 2, recueils de morceaux choisis à l'intention des classes du second degré.",
+        "L'Académie était aussi pressée par différents services publics de définir les termes tahitiens nécessaires pour que ces services communiquent avec le public de langue tahitienne. Il s'agissait en général de termes nouveaux qui n’avaient pas encore d'équivalents dans la langue locale. Cette requête amena la publication d'un \"Petit lexique du vocabulaire technique\".",
+        "​La grammaire publiée, l'Académie put enfin se consacrer à la compilation d'un dictionnaire Tahitien-Français, tout en préparant celle d'un dictionnaire Français-Tahitien. Là encore, les travaux durèrent plus de 10 ans, mais dans le milieu de l'année 1999, ce dictionnaire de 576 pages toujours du format 21 x 29 cm parut et remporta d'emblée un très grand succès. En effet, l'Académie doit le rééditer pour la deuxième fois, près de 5.000 exemplaires ont déjà été vendus.",
+        "À partir de 1999, la commission de la langue s'est attelée au dictionnaire Français-Tahitien. Il s'agit d'un travail très différent de celui qui avait été mis au point pour le dictionnaire Tahitien-Français. Beaucoup de termes français n'ont pas d'équivalents tahitiens, il faut donc proposer des mots ayant des significations voisines ou créer des mots nouveaux car ce dictionnaire ne pourra être vraiment utile que s'il permet d'établir un large pont entre les deux langues afin d'habituer les Polynésiens à être capable d'exprimer en tahitien ce qu'ils peuvent dire en français.",
+        "En 2017, l'académie a publié un deuxième dictionnaire Tahitien/Français un peu plus complet que celui de 1999 et sous un format différent.",
+        "L'internet devrait pouvoir faire profiter de ces travaux ceux qui recherchent la traduction en tahitien de mots français avant même que la compilation soit complètement terminée (voir notre dictionnaire en ligne) .",
+        "Conclusion",
+        "La langue tahitienne est bien plus qu'un simple moyen de communication : elle est l'expression vivante de notre identité, de notre histoire et de notre culture.",
+        "A travers les travaux de l'Académie tahitienne, un héritage précieux a été patiemment recueilli, structuré et transmis. Ce document s'inscrit dans cette continuité, avec le souhait de contribuer à faire connaître et reconnaître l'importance de cette langue au sein de notre société.",
+        "En partageant ces éléments, c'est aussi une part de mémoire collective que nous transmettons, dans l'espoir qu'elle continue de vivre et de s'épanouir au fil des générations.",
+        "Tē Vāna'a Nui",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "dictionnaire": {
+      "url": "https://www.farevanaa.pf/fra/dictionnaire",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "DICTIONNAIRE EN LIGNE",
+        "Cherchez des mots à partir du tahitien ou du français",
+        "-->",
+        "0) { galerie.n = galerie.n - 1; } else { galerie.n = 0; button.style.display = 'none'; }",
+        "next.style.display = (galerie.n == galerie.photos.length - 1) ? 'none' : 'block';",
+        "laphoto.style.display = 'none';laphoto.setAttribute('src', '');",
+        "laphoto.src = 'http'+galerie.photos[galerie.n].s+'://farevanaa.cloud.pf/fichier/fichier.php?a&id_fichier='+galerie.photos[galerie.n].image;",
+        "lalegende.textContent = '';",
+        "var parties = galerie.legende.split(',');",
+        "var nomVernaculaire = parties[0] ? parties[0].trim() : '';",
+        "var nomScientifique = parties.slice(1).join(',').trim();",
+        "var spanGras = document.createElement('span');",
+        "spanGras.style.fontWeight = 'bold';",
+        "spanGras.textContent = nomVernaculaire;",
+        "lalegende.appendChild(spanGras);",
+        "if (nomScientifique) {lalegende.appendChild(document.createTextNode(', '));",
+        "var spanItalique = document.createElement('span');",
+        "spanItalique.style.fontStyle = 'italic';",
+        "spanItalique.textContent = nomScientifique;",
+        "lalegende.appendChild(spanItalique);",
+        "}",
+        "if (galerie.photos[galerie.n].legende) {var morceauxPhoto = galerie.photos[galerie.n].legende.split(',');",
+        "for (var i = 0; i < > ×",
+        "Rechercher en tahitien et français",
+        "Rechercher du tahitien vers le français",
+        "Rechercher du français vers le tahitien",
+        "Rechercher dans les définitions",
+        "Rechercher dans le corps des articles",
+        "Rechercher dans tout le dictionnaire",
+        "Le mot ou locution complète",
+        "La séquence de caractères",
+        "Un lexème complet",
+        "Sans tenir compte des accents",
+        "En tenant compte des accents",
+        "Après plus de trente ans de travaux et de recherches continus, l'Académie Tahitienne propose au public ce dictionnaire.",
+        "Nous nous sommes fixés comme tâche de reprendre et de compléter le travail des missionnaires de la London Missionary Society, en l'occurence le dictionnaire de John DAVIES, et celui de Mgr Tepano JAUSSEN.",
+        "Nous avons conscience que notre travail demeure encore imparfait et nous espérons qu'une large diffusion permettra de découvrir les inexactitudes et les oublis qui pourront être corrigés dans les éditions ultérieures.",
+        "15 275 388 recherches",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "membres": {
+      "url": "https://www.farevanaa.pf/fra/membres",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "MEMBRES",
+        "La composition de l'Académie de sa création jusqu'à aujourd'hui",
+        "-->",
+        "Académiciens Actuels",
+        "Mme Flora AURIMA DEVATINE",
+        "Installée le 2 août 1974. Directrice de 2017 à 2023.",
+        "M Médéric BERNARDINO",
+        "Installé le 10 juin 2013. En remplacement de M. Marc TEVANE. Élu Chancelier en juin 2023. Élu Assesseur le 25 juin 2026.",
+        "M Juanito Patrice BURNS",
+        "Élu le 21 novembre 2025. Installé le 27 février 2026. En remplacement de M. Timi TEVERO. Elu Assesseur le 25 juin 2026.",
+        "Mme Voltina DAUPHIN",
+        "Élue le 12 avril 2002. Installée le 26 avril 2002. En remplacement de Mme Geneviève CADOUSTEAU-CLARK. Élue Secrétaire en juin 2023. Réélue secrétaire le 25 juin 2026.",
+        "Mme Emma FAUA-TUFARIUA",
+        "Élue le vendredi 31 mars 2017. Installée le 09 juin 2017. En remplacement de M. John Taroanui DOOM.",
+        "M Julien MAHAA",
+        "Élu le 19 mai 2023. Installé le 18 novembre 2023. En remplacement de M.Yves LEMAITRE.",
+        "M Terai Mapuanga NATIKI",
+        "Élu le 19 mai 2023. Installé le 18 novembre 2023. En remplacement de M.Mehao dit Ame HURI",
+        "M Emmanuel NAUTA",
+        "Élu le 04 juin 2021. Installé le 19 novembre 2021. En remplacement de M.Jean-Claude TERIIEROOITERAI. Elu Directeur en juin 2023. Réélu Directeur le 25 juin 2026",
+        "Mme Pauline NIVA",
+        "Élue le 04 juin 2021. Installée le 19 novembre 2021. En remplacement de Mme Virginia TERIIAMA.",
+        "Mme Johanna NOUVEAU",
+        "Élue le 10 mars 2000. Installée le 26 mai 2000. En remplacement de M. Roland SUE. Élue Trésorière en juin 2023. Réélue trésorière le 25 juin 2026.",
+        "Mme Florienne PANAI",
+        "Élue le 24 Novembre 2006. Installée le 15 décembre 2006. En remplacement de Mme Jessie POROI",
+        "M Raymond Vānaga PIETRI",
+        "Installé le 02 août 1974.",
+        "Mme Ludmila TAPEA-CHIN MEUN",
+        "Élue le 19 mai 2023. Installée le 18 novembre 2023. En remplacement de Mgr Hubert COPPENRATH.",
+        "Mme Eri TAURAA HAUATA",
+        "Élue le 21 novembre 2025. Installée le 27 février 2026. En remplacement de John MAIRAI. Élue Chancelière le 25 juin 2026.",
+        "Mme Yvette TEMAURI",
+        "Élue le 5 février 2010. Installée le 30 avril 2010. En remplacement de Pasteur Arapari PAPARAI. Élue Assesseur en juin 2023. Réélue Assesseur le 25 juin 2025.",
+        "M Thomas TERIITEPOROUARAI",
+        "Élu le 04 juin 2021. Installé le 19 novembre 2021. En remplacement de M.Myron MATAOA",
+        "Mme Denise TEROROTUA ÉPOUSE RAAPOTO",
+        "Élue le 28 février 2003. Installée le 10 mars 2003. En remplacement de Mme Rosa KLIMA.",
+        "Dr Charles TETARIA",
+        "Élu le vendredi 31 mars 2017. Installé le 09 juin 2017. En remplacement de Mme Patua COULIN.",
+        "Mme Patricia TUHOE",
+        "Élue le vendredi 31 mars 2017. Installée le 09 juin 2017. En remplacement de M. Duro RAAPOTO.",
+        "Composition du To'ohitu",
+        "Emmanuel NAUTA",
+        "Élu le 04 juin 2021. Installé le 19 novembre 2021. En remplacement de M.Jean-Claude TERIIEROOITERAI. Elu Directeur en juin 2023. Réélu Directeur le 25 juin 2026",
+        "Eri TAURAA HAUATA",
+        "Élue le 21 novembre 2025. Installée le 27 février 2026. En remplacement de John MAIRAI. Élue Chancelière le 25 juin 2026.",
+        "Voltina DAUPHIN",
+        "Élue le 12 avril 2002. Installée le 26 avril 2002. En remplacement de Mme Geneviève CADOUSTEAU-CLARK. Élue Secrétaire en juin 2023. Réélue secrétaire le 25 juin 2026.",
+        "Johanna NOUVEAU",
+        "Élue le 10 mars 2000. Installée le 26 mai 2000. En remplacement de M. Roland SUE. Élue Trésorière en juin 2023. Réélue trésorière le 25 juin 2026.",
+        "Médéric BERNARDINO",
+        "Installé le 10 juin 2013. En remplacement de M. Marc TEVANE. Élu Chancelier en juin 2023. Élu Assesseur le 25 juin 2026.",
+        "Yvette TEMAURI",
+        "Élue le 5 février 2010. Installée le 30 avril 2010. En remplacement de Pasteur Arapari PAPARAI. Élue Assesseur en juin 2023. Réélue Assesseur le 25 juin 2025.",
+        "Juanito Patrice BURNS",
+        "Élu le 21 novembre 2025. Installé le 27 février 2026. En remplacement de M. Timi TEVERO. Elu Assesseur le 25 juin 2026.",
+        "Anciens Académiciens",
+        "Mme Geneviève CADOUSTEAU-CLARK",
+        "Académicienne de 1974 à 2001",
+        "M Etienne Tuaehaa CHIMIN",
+        "Académicien de 2002 à 2020.",
+        "Mgr Hubert COPPENRATH",
+        "Académicien de 1974 à 2022.",
+        "Mme Patua COULIN",
+        "Académicienne de 1983 à 2017",
+        "M John Taroanui DOOM",
+        "Académicien de 1974 à 2017",
+        "Mme Simone HARGOUS",
+        "Académicienne de 1989 à 2005.",
+        "M Alexandre HOLOZET",
+        "Académicien de 1974 à 1989.",
+        "M Ame Mehao HURI",
+        "Académicien de 1974 à 2022.",
+        "M Joseph KIMITETE",
+        "Académicien de 1974 à 1978.",
+        "Mme Rosa KLIMA",
+        "Académicienne de 1974 à 2003",
+        "M Willy LAGARDE",
+        "Académicien de 1974 à 2002",
+        "M Paul LANGOMAZINO",
+        "Académicien de 1974 à 1979",
+        "M Yves LEMAITRE",
+        "Académicien de 1974 à 1983. Puis ré-intégration de 1984 à 2022.",
+        "M John MAIRAI",
+        "Élu le 04 juin 2021. Installé le 19 novembre 2021. En remplacement de M.Etienne Tuaehaa CHIMIN",
+        "M John MARTIN",
+        "Académicien de 1974 à 2013",
+        "M Myron MATAOA",
+        "Académicien de 1978 à 2020.",
+        "Pasteur Arapari PAPARAI",
+        "Académicien de 1979 à 2010.",
+        "Mme Antonina PENI",
+        "Académicienne de 1974 à 2000",
+        "Mme Jessie POROI",
+        "Académicienne de 1974 à 2000",
+        "M Paul PREVOST",
+        "Académicien de 1974 à 1983",
+        "M Samuel RAAPOTO",
+        "Académicien de 1974 à 1976.",
+        "M Duro RAAPOTO",
+        "Académicien de 1983 à 2017",
+        "M Elie SALMON",
+        "Académicien de 1974 à 1998",
+        "M Francis SANFORD",
+        "Académicien de 1974 à 1978",
+        "M Roland SUE",
+        "Académicien de 1974 à 2000",
+        "Mme Virginia TERIIAMA",
+        "Académicienne de 2005 à 2019.",
+        "M Jean claude TERIIEROOITERAI",
+        "Académicien de 2013 à 2020.",
+        "M Victor TERIIEROOITERAI",
+        "Académicien de 1976 à 1984",
+        "M Marc TEVANE",
+        "Académicien de 1974 à 2013.",
+        "Académiciens Honoraires",
+        "Mme Louise PELTZER-GROZNYK",
+        "Académicienne de 1998 à 2023. Depuis, académicienne honoraire suite à sa démission.",
+        "M Winston PUKOKI",
+        "Élu le 28 janvier 2000. Installé le 10 mars 2000. En remplacement de Mme Antonina PENI. Académicien honoraire.",
+        "M Pascalino, Timi TEVERO",
+        "Élu le 19 mai 2023. Installé le 18 novembre 2023. En remplacement de Mme Louise PELTZER-GROZNYKH. Académicien honoraire",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "missions": {
+      "url": "https://www.farevanaa.pf/fra/missions",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "MISSIONS",
+        "Ses missions, les textes fondateurs",
+        "-->",
+        "Conformément aux textes en vigueur, la mission dévolue à l'Académie tahitienne - Fare Vāna'a est de sauvegarder et d'enrichir la langue , et notamment :",
+        "normaliser le vocabulaire, la grammaire et l'orthographe,",
+        "en étudier les origines, l'évolution et la parenté avec d'autres langues parlées dans le Pacifique,",
+        "favoriser la publication d'ouvrages rédigés en langue tahitienne et la traduction en langue tahitienne de la littérature mondiale ,",
+        "faire de la langue tahitienne un outil de recherche pour tous ceux qui s'intéressent au folklore à l'ethnologie, à l'archéologie, à l'histoire et d'une manière plus générale à tous les aspects de la science concernant le Pacifique,",
+        "rendre à la langue tahitienne les lettres de noblesse que va lui a valu une tradition séculaire,",
+        "promouvoir l'enseignement généralisé de la langue tahitienne,",
+        "veiller à l'utilisation correcte de la langue tahitienne dans toutes les formes d'expression (chants, publicité, etc...).",
+        "Textes fondateurs",
+        "Statuts de l'Académie Tahitienne",
+        "Règlement Intérieur",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Statuts de l'Académie Tahitienne",
+          "href": "https://www.farevanaa.pf/static/statuts.pdf"
+        },
+        {
+          "text": "Règlement Intérieur",
+          "href": "https://www.farevanaa.pf/static/ri.pdf"
+        },
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "informations": {
+      "url": "https://www.farevanaa.pf/fra/informations",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "INFORMATIONS",
+        "Informations diverses et newsletter",
+        "-->",
+        "Informations diverses et newsletter",
+        "Le dictionnaire en ligne de l'Académie tahitienne - Fare Vāna'a ne se limite pas à la simple consultation des mots et de leurs définitions. Il s'enrichit aussi d'un espace dédié aux actualités linguistiques, aux événements culturels et aux mises à jour du site",
+        "Dans cette section, vous trouverez :",
+        "Des informations diverses : articles sur la langue tahitienne, son évolution, son usage contemporain et ses particularités.",
+        "Des actualités : annonces des nouvelles fonctionnalités du dictionnaire, mises à jour importantes et projets en cours.",
+        "Une newsletter : inscrivez-vous pour recevoir directement dans votre boîte mail des articles sur la langue et la culture tahitienne, des conseils linguistiques et des nouveautés du site.",
+        "Restez informés et plongez au cœur de la langue tahitienne en vous abonnant à notre newsletter !",
+        "×",
+        "S'abonner à la newsletter",
+        "Nom :",
+        "Prénom :",
+        "E-mail :",
+        "Veuillez choisir la langue dans laquelle vous souhaitez recevoir la newsletter :",
+        "Français",
+        "Tahitien",
+        "J'accepte de recevoir un email de la part de l'Académie Tahitienne",
+        "S'abonner",
+        "Archives",
+        "Choisir une newsletter : -->",
+        "-->",
+        "Sélectionner une newsletter",
+        "Newsletters - 2024",
+        "Newsletters - 2025",
+        "Newsletters - 2026",
+        "Newsletter - Juillet 2024",
+        "Newsletter - Septembre 2024",
+        "Newsletter - Octobre 2024",
+        "Newsletter - Novembre 2024",
+        "Newsletter - Janvier 2025",
+        "Newsletter - Février 2025",
+        "Newsletter - Mars 2025",
+        "Newsletter - Mai 2025",
+        "Newsletter - Juin 2025",
+        "Newsletter - Juillet 2025",
+        "Newsletter - Août 2025",
+        "Newsletter - Septembre 2025",
+        "Newsletter - Novembre 2025",
+        "Newsletter - Décembre 2025",
+        "Newsletter - Février 2026",
+        "Newsletter - Mars 2026",
+        "Newsletter - Mai 2026",
+        "Newsletter - Juin 2026",
+        "Newsletter - Juillet 2026",
+        "Newsletter - Septembre 2026",
+        "-->",
+        "Les deux dernières newsletters :",
+        "-->",
+        "Newsletter - Juillet 2026",
+        "Newsletter - Septembre 2026",
+        "Newsletter - Juillet 2024",
+        "Newsletter - Septembre 2024",
+        "Newsletter - Octobre 2024",
+        "Newsletter - Novembre 2024",
+        "Newsletter - Janvier 2025",
+        "Newsletter - Février 2025",
+        "Newsletter - Mars 2025",
+        "Newsletter - Mai 2025",
+        "Newsletter - Juin 2025",
+        "Newsletter - Juillet 2025",
+        "Newsletter - Août 2025",
+        "Newsletter - Septembre 2025",
+        "Newsletter - Novembre 2025",
+        "Newsletter - Décembre 2025",
+        "Newsletter - Février 2026",
+        "Newsletter - Mars 2026",
+        "Newsletter - Mai 2026",
+        "Newsletter - Juin 2026",
+        "Newsletter - Juillet 2026",
+        "Newsletter - Septembre 2026",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Newsletter - Juillet 2024",
+          "href": "https://www.farevanaa.pf/download/3"
+        },
+        {
+          "text": "Newsletter - Septembre 2024",
+          "href": "https://www.farevanaa.pf/download/4"
+        },
+        {
+          "text": "Newsletter - Octobre 2024",
+          "href": "https://www.farevanaa.pf/download/5"
+        },
+        {
+          "text": "Newsletter - Novembre 2024",
+          "href": "https://www.farevanaa.pf/download/6"
+        },
+        {
+          "text": "Newsletter - Janvier 2025",
+          "href": "https://www.farevanaa.pf/download/9"
+        },
+        {
+          "text": "Newsletter - Février 2025",
+          "href": "https://www.farevanaa.pf/download/1"
+        },
+        {
+          "text": "Newsletter - Mars 2025",
+          "href": "https://www.farevanaa.pf/download/8"
+        },
+        {
+          "text": "Newsletter - Mai 2025",
+          "href": "https://www.farevanaa.pf/download/21"
+        },
+        {
+          "text": "Newsletter - Juin 2025",
+          "href": "https://www.farevanaa.pf/download/24"
+        },
+        {
+          "text": "Newsletter - Juillet 2025",
+          "href": "https://www.farevanaa.pf/download/47"
+        },
+        {
+          "text": "Newsletter - Août 2025",
+          "href": "https://www.farevanaa.pf/download/48"
+        },
+        {
+          "text": "Newsletter - Septembre 2025",
+          "href": "https://www.farevanaa.pf/download/51"
+        },
+        {
+          "text": "Newsletter - Novembre 2025",
+          "href": "https://www.farevanaa.pf/download/52"
+        },
+        {
+          "text": "Newsletter - Décembre 2025",
+          "href": "https://www.farevanaa.pf/download/66"
+        },
+        {
+          "text": "Newsletter - Février 2026",
+          "href": "https://www.farevanaa.pf/download/67"
+        },
+        {
+          "text": "Newsletter - Mars 2026",
+          "href": "https://www.farevanaa.pf/download/71"
+        },
+        {
+          "text": "Newsletter - Mai 2026",
+          "href": "https://www.farevanaa.pf/download/74"
+        },
+        {
+          "text": "Newsletter - Juin 2026",
+          "href": "https://www.farevanaa.pf/download/76"
+        },
+        {
+          "text": "Newsletter - Juillet 2026",
+          "href": "https://www.farevanaa.pf/download/77"
+        },
+        {
+          "text": "Newsletter - Juillet 2026",
+          "href": "https://www.farevanaa.pf/download/79"
+        },
+        {
+          "text": "Newsletter - Septembre 2026",
+          "href": "https://www.farevanaa.pf/download/80"
+        },
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "publications": {
+      "url": "https://www.farevanaa.pf/fra/publications",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "PUBLICATIONS",
+        "Les ouvrages et travaux de référence publiés par l'Académie Tahitienne",
+        "-->",
+        "Découvrez nos ressources sur la langue tahitienne",
+        "L'Académie tahitienne - Fare Vāna'a met à votre disposition un ensemble de ressources dédiées à la langue tahitienne, regroupées en plusieurs rubriques. Que vous soyez apprenant, passionné de linguistique ou simplement curieux, vous y trouverez des outils essentiels pour enrichir vos connaissances et approfondir votre maîtrise du tahitien.",
+        "Dans cette section, vous pourrez explorer :",
+        "Le dictionnaire : un référentiel complet des mots tahitiens avec leurs définitions, traductions et usages.",
+        "La grammaire : des explications claires sur les règles grammaticales fondamentales du tahitien.",
+        "Le lexique : un ensemble de listes thématiques de vocabulaire pour enrichir votre expression.",
+        "Les ouvrages littéraires édités et disponibles à l'Académie tahitienne : une sélection d'ouvrages en tahitien publiés par le Fare Vāna‘a , témoins de la richesse culturelle et linguistique polynésienne.",
+        "Les ouvrages littéraires étrangers traduits en tahitien : des oeuvres du patrimoine littéraire mondial adaptées dans la langue tahitienne pour le plaisir des lecteurs.",
+        "Plongez au coeur de la langue et de la littérature tahitienne et explorez ces ressources qui contribuent à la préservation et à la transmission de notre patrimoine linguistique",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "contributions": {
+      "url": "https://www.farevanaa.pf/fra/contributions",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "CONTRIBUTIONS",
+        "Voici les contributions au dictionnairre en ligne de l'Académie Tahitienne",
+        "-->",
+        "Les étymons du Polynesian lexicon",
+        "Sous certaines entrées en tahitien du dictionnaire en ligne de l'Académie tahitienne, les liens intitulés Voir Pollex redirigent l'utilisateur vers une page précisant, en l'état actuel des connaissances en linguistique historique polynésienne, l'étymon et les cognats associés à cette entrée. Cette information, lorsqu'elle est disponible, est puisée sur le site Polynesian Lexicon Online titre court : Pollex Online. ​",
+        "Pour utiliser cette information, il convient de citer la référence suivante : Greenhill SJ & Clark R (2011). POLLEX-Online: The Polynesian Lexicon Project Online. Oceanic Linguistics, 50(2), 551-559.",
+        "Pour en savoir davantage, vous pouvez consulter la page d'accueil du Pollex Online.",
+        "La sonorisation du dictionnaire",
+        "Les entrées en tahitien du dictionnaire en ligne sont progressivement sonorisées en respectant la prononciation préconisée par l'Académie tahitienne.",
+        "Prise de son : Maiko Mou (ESPE-UPF) Voix : Étienne Raapoto, Virginia Teriiama",
+        "Taxonomie scientifique et iconographies des plantes",
+        "​Les noms scientifiques correspondant aux noms vernaculaires tahitiens du dictionnaire en ligne de l'Académie tahitienne ont été révisés en 2022 par Ravahere Taputuarai dans le cadre d'un projet financé par l'Université de la Polynésie française (laboratoire Eastco). Ce travail a fait l'objet d'une vérification complémentaire par Jean-Yves Meyer et Jean-François Butaud.",
+        "Les photos des plantes ont été réalisées par Ravahere Taputuarai. Ces images sont placées sous licence Creative commons CC BY-NC. Elles peuvent être copiées, partagées et transformées selon les conditions suivantes : l'utilisateur doit en citer la source (Ravahere Taputuarai, Dictionnaire en ligne de l'Académie tahitienne) et aucun usage commercial n'est autorisé.",
+        "La fonction de concordance",
+        "Le dictionnaire en ligne comporte une fonction de concordance qui permet à un utilisateur, en partant d'un mot cible, de visualiser les occurrences de ce mot dans un corpus ​de textes en tahitien références et déposés sur Ana'ite, la bibliothèque scientifique numérique de l'Université de la Polynésie française (UPF). Le développement de cette fonction a bénéficié d'une subvention de CollEx-Persée et d'un financement de l'UPF.",
+        "Les tâches de transcription et de corrélation ont été réalisées par des étudiants de l'UPF : Marie-Ange Auméran, Albert Hugues, Maeva Mauati, Nicodème Mauati, Homai Mooria, Rautini Opuu, Rhena Pae, Takurua Parent, Haiata Poherui, Taraina Rai, Teiho Temanu, Pauline Tuaihiva, Hei-iti Tuanua.",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Pollex Online.",
+          "href": "https://pollex.eva.mpg.de/"
+        },
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "liens": {
+      "url": "https://www.farevanaa.pf/fra/liens",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "LIENS",
+        "Quelques sites de référence, notamment sur les langues polynésiennes",
+        "-->",
+        "Conservatoire Artistique Territorial - Te Fare Upa Rau",
+        "Ethnologue",
+        "Ethnologue language name index",
+        "FREELANG Font Center - Polices de caractère",
+        "Hiro'a",
+        "Institut NAtional des Langues et Civilisations Orientales (INALCO)",
+        "Kualono",
+        "Ministère de la Culture de la Polynésie française",
+        "Pacific linguistic publishers",
+        "Présidence du Gouvernement de la Polynésie française",
+        "Service-public.pf, l'administration en ligne en Polynésie française",
+        "Société des Océanistes",
+        "Te Fare Tauhiti Nui - La Maison de la Culture",
+        "Te taura whiri i te reo maori",
+        "University of Auckland libraries, collections, services",
+        "University of Hawaii",
+        "University of Hawaii Press",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Conservatoire Artistique Territorial - Te Fare Upa Rau",
+          "href": "http://www.conservatoire.pf/"
+        },
+        {
+          "text": "Ethnologue",
+          "href": "http://www.ethnologue.com/"
+        },
+        {
+          "text": "Ethnologue language name index",
+          "href": "https://www.ethnologue.com/browse/names/"
+        },
+        {
+          "text": "FREELANG Font Center - Polices de caractère",
+          "href": "http://www.freelang.com/freelang/polices/index.html"
+        },
+        {
+          "text": "Hiro'a",
+          "href": "https://www.hiroa.pf/"
+        },
+        {
+          "text": "Institut NAtional des Langues et Civilisations Orientales (INALCO)",
+          "href": "http://www.inalco.fr/"
+        },
+        {
+          "text": "Kualono",
+          "href": "http://www.olelo.hawaii.edu/"
+        },
+        {
+          "text": "Ministère de la Culture de la Polynésie française",
+          "href": "http://www.culture.gov.pf"
+        },
+        {
+          "text": "Pacific linguistic publishers",
+          "href": "https://pacling.anu.edu.au\n"
+        },
+        {
+          "text": "Présidence du Gouvernement de la Polynésie française",
+          "href": "http://www.presidence.pf"
+        },
+        {
+          "text": "Service-public.pf, l'administration en ligne en Polynésie française",
+          "href": "http://www.service-public.pf"
+        },
+        {
+          "text": "Société des Océanistes",
+          "href": "https://www.oceanistes.org/oceanie/"
+        },
+        {
+          "text": "Te Fare Tauhiti Nui - La Maison de la Culture",
+          "href": "http://www.maisondelaculture.pf"
+        },
+        {
+          "text": "Te taura whiri i te reo maori",
+          "href": "http://www.tetaurawhiri.govt.nz/"
+        },
+        {
+          "text": "University of Auckland libraries, collections, services",
+          "href": "https://www.auckland.ac.nz/en/library.html"
+        },
+        {
+          "text": "University of Hawaii",
+          "href": "http://www.hawaii.edu/"
+        },
+        {
+          "text": "University of Hawaii Press",
+          "href": "http://www.uhpress.hawaii.edu/journals/ol/"
+        },
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "contact": {
+      "url": "https://www.farevanaa.pf/fra/contact",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "CONTACT",
+        "Nos coordonnées",
+        "-->",
+        "Fare Vāna'a - Académie Tahitienne",
+        "BP 2609 - 98713 PAPEETE - TAHITI 19 Rue des Poilus Tahitiens",
+        "(689) 40.50.15.50",
+        "(689) 40.41.29.85",
+        "Courriel : farevanaa@gmail.com",
+        "N°TAHITI : 2501",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    },
+    "arbre": {
+      "url": "https://www.farevanaa.pf/fra/arbre",
+      "title": "Académie tahitienne - Fare Vana'a",
+      "content": [
+        "LANGUES POLYNÉSIENNES",
+        "Les tresses généalogiques des langues polynésiennes",
+        "-->",
+        "-->",
+        "Développements ISS et Tahiti ingénierie"
+      ],
+      "images": [
+        {
+          "src": "images/accroches/{FLASH}.jpg",
+          "alt": ""
+        }
+      ],
+      "external_links": [
+        {
+          "text": "Présidence",
+          "href": "http://www.presidence.pf/"
+        },
+        {
+          "text": "OPT",
+          "href": "http://www.opt.pf/"
+        },
+        {
+          "text": "UPF",
+          "href": "http://www.upf.pf/fr"
+        },
+        {
+          "text": "Socredo",
+          "href": "https://www.socredo.pf/"
+        },
+        {
+          "text": "ISS",
+          "href": "http://www.iss.pf"
+        },
+        {
+          "text": "Tahiti ingénierie",
+          "href": "http://www.tahiti-ingenierie.pf"
+        }
+      ]
+    }
+  }
+}
