@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dictionnaire tahitien – français</title>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <a href="#/" class="title">Dictionnaire <span>tahitien · français</span></a>
+    <p class="sub">Consultation hors ligne des données du dictionnaire de l'Académie tahitienne</p>
+  </div>
+  <form class="search" id="searchForm" role="search" autocomplete="off">
+    <div class="field">
+      <input id="q" type="search" placeholder="Rechercher un mot…" aria-label="Rechercher" spellcheck="false">
+      <div class="keys" id="keys" aria-label="Caractères tahitiens">
+        <button type="button" data-k="'" title="ʻeta (coup de glotte)">ʻ</button>
+        <button type="button" data-k="ā">ā</button>
+        <button type="button" data-k="ē">ē</button>
+        <button type="button" data-k="ī">ī</button>
+        <button type="button" data-k="ō">ō</button>
+        <button type="button" data-k="ū">ū</button>
+      </div>
+    </div>
+    <div class="modes" role="radiogroup" aria-label="Type de recherche">
+      <label><input type="radio" name="mode" value="tah" checked> Tahitien → français</label>
+      <label><input type="radio" name="mode" value="fra"> Français → tahitien</label>
+      <label><input type="radio" name="mode" value="ex"> Dans les exemples</label>
+    </div>
+  </form>
+  <nav class="letters" id="letters" aria-label="Parcourir par lettre"></nav>
+</header>
+
+<main class="layout">
+  <aside class="results" id="resultsPane">
+    <div class="results-head" id="resultsHead"></div>
+    <div class="filters">
+      <select id="fPos" aria-label="Filtrer par nature grammaticale">
+        <option value="">Toutes natures</option>
+        <option value="n.c.">Nom commun (n.c.)</option>
+        <option value="n.p.">Nom propre (n.p.)</option>
+        <option value="v.t.">Verbe transitif (v.t.)</option>
+        <option value="v.i.">Verbe intransitif (v.i.)</option>
+        <option value="v.e.">Verbe d'état (v.e.)</option>
+        <option value="adj.">Adjectif (adj.)</option>
+        <option value="adv.">Adverbe (adv.)</option>
+        <option value="interj.">Interjection (interj.)</option>
+        <option value="expr">Expressions</option>
+      </select>
+      <label><input type="checkbox" id="fAudio"> Avec audio</label>
+    </div>
+    <ol class="list" id="results"></ol>
+    <button class="more" id="more" hidden>Afficher plus</button>
+  </aside>
+  <article class="entry" id="entry" tabindex="-1">
+    <div class="loading" id="loading">Chargement du dictionnaire…</div>
+  </article>
+</main>
+
+<footer class="foot">
+  <p>Données extraites du dictionnaire en ligne de l'Académie tahitienne – Fare Vāna'a
+  (<a href="https://www.farevanaa.pf/fra/dictionnaire" target="_blank" rel="noopener">farevanaa.pf</a>).
+  Interface non officielle, à usage de consultation. <span id="counts"></span></p>
+</footer>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>
