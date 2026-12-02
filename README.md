@@ -52,8 +52,18 @@ Pour une sous-entrée, `is_full` vaut `false`, `definitions` est vide, `gloss` c
 ## Site de consultation (`site/`)
 
 Interface web statique (HTML/CSS/JS, sans dépendance) pour consulter le dictionnaire :
-recherche tahitien → français (macrons et ʻeta facultatifs), recherche français → tahitien
-dans les définitions, parcours par lettre, renvois Syn./Cf. cliquables, prononciations audio.
+
+- recherche tahitien → français (macrons et ʻeta facultatifs), avec des touches ʻ ā ē ī ō ū ;
+- recherche français → tahitien dans les définitions, et recherche dans les phrases d'exemple ;
+- filtres par nature grammaticale (n.c., v.t., adj.…, expressions) et « avec audio » ;
+- parcours par lettre, listes par thème (pays, poissons, oiseaux, plantes…), mot au hasard ;
+- favoris enregistrés dans le navigateur (`localStorage`) ;
+- renvois Syn./Cf. cliquables, prononciations audio.
+
+Les thèmes sont détectés automatiquement par `site/build.py` à partir de la première définition
+de chaque article (règles `THEMES` et `PAYS`) : ils peuvent être incomplets.
+Après une modification de `style.css` ou `app.js`, incrémenter `?v=` dans `index.html` pour
+éviter que les navigateurs gardent l'ancienne version en cache.
 
 ```bash
 python3 site/build.py                      # régénère site/data/dico.json depuis dictionnaire.json
