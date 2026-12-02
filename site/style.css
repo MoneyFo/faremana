@@ -110,6 +110,7 @@ a { color: var(--accent); }
 .list a.on { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
 .list .w { font: 600 17px var(--serif); }
 .list .g { display: block; font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.list .from { font-style: italic; color: var(--accent); }
 .more {
   margin: 12px 18px; padding: 8px 14px; border-radius: 8px;
   border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer;

@@ -5,6 +5,7 @@ Usage : python3 site/build.py
 """
 import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "dictionnaire.json")
@@ -18,15 +19,32 @@ CODES = {
 }
 
 
+# Note de travail laissée dans la source (« Ligne à supprimer si non utile »).
+EDITORIAL = re.compile(r"\(+Ligne à supprimer si non utile\)+\.?")
+
+
 def main():
     with open(SRC, encoding="utf-8") as fh:
         data = json.load(fh)
     out = []
+    seen = set()
     for e in data["entries"]:
+        # Entrées en double (même mot, même homographe, même texte) : on garde la première.
+        key = (e["headword"], e.get("homograph"), e["text"])
+        if key in seen:
+            continue
+        seen.add(key)
         rec = {"i": e["id"], "w": e["headword"]}
         if e.get("homograph"):
             rec["h"] = e["homograph"]
-        blocks = [[CODES.get(b["type"], "r"), b["text"]] for b in e["blocks"] if b["type"] != "homograph"]
+        blocks = []
+        for b in e["blocks"]:
+            if b["type"] == "homograph":
+                continue
+            text = EDITORIAL.sub("", b["text"]).strip()
+            if not text or text in ("- Syn.", "- Cf."):
+                continue
+            blocks.append([CODES.get(b["type"], "r"), text])
         if blocks:
             rec["b"] = blocks
         if e.get("audio"):

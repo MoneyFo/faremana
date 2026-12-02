@@ -1,7 +1,8 @@
 "use strict";
 
 const $ = (id) => document.getElementById(id);
-const LETTERS = ["'", "a", "e", "f", "h", "i", "m", "n", "o", "p", "r", "t", "u", "v"];
+// Alphabet tahitien + k (emprunts) ; « # » regroupe les autres initiales (b, c, q…).
+const LETTERS = ["'", "a", "e", "f", "h", "i", "k", "m", "n", "o", "p", "r", "t", "u", "v", "#"];
 const PAGE = 100;
 
 let ENTRIES = [];         // entrées brutes
@@ -31,8 +32,7 @@ async function load() {
     if (!byNorm.has(e.n)) byNorm.set(e.n, []);
     byNorm.get(e.n).push(e);
   }
-  const c = data.meta.counts;
-  $("counts").textContent = `${c.entries.toLocaleString("fr")} entrées · extraction du ${data.meta.source.extracted_at}.`;
+  $("counts").textContent = `${ENTRIES.length.toLocaleString("fr")} entrées · extraction du ${data.meta.source.extracted_at}.`;
   $("loading").remove();
   route();
 }
@@ -64,7 +64,7 @@ function searchTah(q) {
     else if (l.length > 1 && e.l.includes(l)) r = 4;
     if (r >= 0) out.push([r, e]);
   }
-  out.sort((a, b) => a[0] - b[0] || a[1].l.length - b[1].l.length || a[1].i - b[1].i);
+  out.sort((a, b) => a[0] - b[0] || a[1].l.length - b[1].l.length || b[1].full - a[1].full || a[1].i - b[1].i);
   return out.map((x) => x[1]);
 }
 
@@ -90,10 +90,14 @@ function searchFra(q) {
 }
 
 function browseLetter(letter) {
-  return ENTRIES.filter((e) => {
-    const s = letter === "'" ? e.n : e.n.replace(/^'+/, "");
-    return letter === "'" ? s.startsWith("'") : s.startsWith(letter);
-  });
+  if (letter === "'") return ENTRIES.filter((e) => e.n.startsWith("'"));
+  const initial = (e) => e.n.replace(/^'+/, "").charAt(0);
+  if (letter === "#") return ENTRIES.filter((e) => !LETTERS.includes(initial(e)));
+  return ENTRIES.filter((e) => initial(e) === letter);
+}
+
+function letterLabel(l) {
+  return l === "'" ? "ʻeta (')" : l === "#" ? "autres initiales" : l.toUpperCase();
 }
 
 // --- Liste de résultats --------------------------------------------------
@@ -125,6 +129,7 @@ function appendResults() {
     }
     const on = e.i === current.activeId ? " class=\"on\"" : "";
     const sup = e.h ? `<sup>${esc(e.h)}</sup>` : "";
+    if (e.P) g = `<span class="from">expr. de ${esc(e.P)} ·</span> ${g}`;
     return `<li><a href="#/mot/${e.i}"${on} data-id="${e.i}"><span class="w">${esc(e.w)}${sup}</span><span class="g">${g}</span></a></li>`;
   }).join("");
   $("results").insertAdjacentHTML("beforeend", html);
@@ -267,7 +272,7 @@ function route() {
   } else if ((m = h.match(/^\/lettre\/(.)$/))) {
     const l = m[1];
     current.query = "";
-    showList(browseLetter(l), `Lettre ${l === "'" ? "ʻeta (')" : l.toUpperCase()}`);
+    showList(browseLetter(l), `Lettre ${letterLabel(l)}`);
     for (const a of document.querySelectorAll(".letters a[data-l]")) a.classList.toggle("on", a.dataset.l === l);
     showHome();
   } else {
@@ -277,7 +282,7 @@ function route() {
 }
 
 // --- Événements ----------------------------------------------------------
-$("letters").innerHTML = LETTERS.map((l) => `<a href="#/lettre/${encodeURIComponent(l)}" data-l="${esc(l)}">${l === "'" ? "ʻ" : l.toUpperCase()}</a>`).join("") +
+$("letters").innerHTML = LETTERS.map((l) => `<a href="#/lettre/${encodeURIComponent(l)}" data-l="${esc(l)}" title="Lettre ${letterLabel(l)}">${l === "'" ? "ʻ" : l === "#" ? "…" : l.toUpperCase()}</a>`).join("") +
   `<a class="tool" href="#" id="random">Mot au hasard</a>`;
 
 let timer;
